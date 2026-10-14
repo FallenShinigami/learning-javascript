@@ -191,10 +191,42 @@
 //     alert("3");
 //     break;
 // }
-let user = {
-  name: "John",
-  surname: "Smith",
+// let user = {
+//   name: "John",
+//   surname: "Smith",
+// };
+
+// user.name = "Pete";
+// delete user.name;
+
+// let salaries = {
+//   John: 100,
+//   Ann: 160,
+//   Pete: 130,
+// };
+// let sum = 0;
+// for (let sal in salaries) {
+//   sum += salaries[sal];
+// }
+// alert(sum);
+multipliernumber(obj){
+  for (let key of menu){
+    if (typeof obj[key] == 'number'){
+      obj[key] *= 2;
+    }
+
+    
+  }
+}
+let menu = {
+  width : 400,
+  height : 300,
+  title : "My menu"
 };
 
-user.name = "Pete";
-delete user.name;
+multipliernumber(menu)
+menu = {
+  width: 400,
+  height: 600,
+  title: "My menu"
+};
