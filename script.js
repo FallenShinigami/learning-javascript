@@ -209,24 +209,27 @@
 //   sum += salaries[sal];
 // }
 // alert(sum);
-multipliernumber(obj){
-  for (let key of menu){
-    if (typeof obj[key] == 'number'){
-      obj[key] *= 2;
-    }
+// multipliernumber(obj){
+//   for (let key of menu){
+//     if (typeof obj[key] == 'number'){
+//       obj[key] *= 2;
+//     }
 
-    
-  }
-}
-let menu = {
-  width : 400,
-  height : 300,
-  title : "My menu"
-};
+//   }
+// }
+// let menu = {
+//   width : 400,
+//   height : 300,
+//   title : "My menu"
+// };
 
-multipliernumber(menu)
-menu = {
-  width: 400,
-  height: 600,
-  title: "My menu"
-};
+// multipliernumber(menu)
+// menu = {
+//   width: 400,
+//   height: 600,
+//   title: "My menu"
+// };
+
+num1 = +prompt("Enter num1=");
+num2 = +prompt("Enter num2=");
+alert(num1 + num2);
