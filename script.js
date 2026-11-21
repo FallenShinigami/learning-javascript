@@ -230,6 +230,16 @@
 //   title: "My menu"
 // };
 
-num1 = +prompt("Enter num1=");
-num2 = +prompt("Enter num2=");
-alert(num1 + num2);
+// num1 = +prompt("Enter num1=");
+// num2 = +prompt("Enter num2=");
+// alert(num1 + num2);
+
+// function sumTo(num){
+//     let sum = 0;
+//     for(let i=0; i<=num; i++){
+//         sum+=i
+//     }
+//     return sum;
+// }
+
+// alert(sumTo(100));
