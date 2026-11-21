@@ -243,3 +243,11 @@
 // }
 
 // alert(sumTo(100));
+
+// function sumTo(num) {
+//   if (num == 1) {
+//     return 1;
+//   }
+//   return num + sumTo(num - 1);
+// }
+// alert(sumTo(5));
