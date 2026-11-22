@@ -251,3 +251,26 @@
 //   return num + sumTo(num - 1);
 // }
 // alert(sumTo(5));
+
+// function fibonaci(num){
+//     if ( num== 1 ){
+//         return 1;}
+//     if (num == 0 ){
+//         return 0
+
+//     }
+
+//     return fibonaci(num - 1) + fibonaci(num - 2);
+//     }
+
+// alert(fibonaci(9))
+
+// function sum(...arg){
+//     let total = 0
+//     for (let num of arg){
+//         total += num;
+
+//     }
+//     return total;
+// }
+// alert(sum(1,2,9,9))
