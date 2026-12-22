@@ -274,3 +274,47 @@
 //     return total;
 // }
 // alert(sum(1,2,9,9))
+
+// let numbers = [10, 20, 30];
+
+// function add(a, b, c) {
+//     return a + b + c;
+// }
+
+// alert(add(...numbers))
+
+// let fruits = ["Apple", "Banana"];
+// let vegetables = ["Potato", "Tomato"];
+// let food = [...fruits, ...vegetables]
+// alert((food))
+// let word = "Hello";
+
+// alert([...word]);
+// alert([word]);
+
+// let student = {
+//     name: "Rahul",
+//     age: 19,
+//     marks: {
+//         maths: 85,
+//         science: 90
+//     }
+// };
+// let updatedStudent ={
+//     ...student ,
+//     name: "Aman",
+//     age: 20,
+//     city: "Dehradun"
+
+// };
+// alert(JSON.stringify(updatedStudent, null, 2));
+
+let user = {
+  name: "Rahul",
+  sayhi() {
+    console.log("Hello " + this.name);
+  },
+};
+
+let greet = user.sayhi;
+greet();
