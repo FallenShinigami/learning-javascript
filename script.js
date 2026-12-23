@@ -309,12 +309,44 @@
 // };
 // alert(JSON.stringify(updatedStudent, null, 2));
 
+// let user = {
+//   name: "Rahul",
+//   sayhi() {
+//     console.log("Hello " + this.name);
+//   },
+// };
+
+// let greet = user.sayhi;
+// greet();
+
+// let user = {
+//   name: "Rahul",
+//   sayhi() {
+//     console.log("Hello " + this.name);
+//   },
+// };
+// greet = user.sayhi.bind(user);
+// let anotheruser = {
+//   name: "alex",
+// };
+
+// greet.call(anotheruser.name);
+// function multiply(a,b){
+//     return a*b;
+// }
+
+// let double = multiply.bind(10,2);
+// console.log(double(5));
+// console.log(double(6));
+
 let user = {
   name: "Rahul",
   sayhi() {
-    console.log("Hello " + this.name);
+    let greet = function () {
+      console.log(this.name);
+    };
+    greet.call(user);
   },
 };
 
-let greet = user.sayhi;
-greet();
+user.sayhi();
