@@ -58,6 +58,18 @@ class Clock {
   }
 }
 
-let clock = new Clock({ template: "h:m:s" });
-clock.start();
-clock.stop();
+// let clock = new Clock({ template: "h:m:s" });
+// clock.start();
+// clock.stop();
+
+class extendedclock extends Clock {
+  constructor({ template, precision = 1000 }) {
+    super({ template });
+    this.precision = precision;
+  }
+
+  start() {
+    this.render();
+    this.timer = setInterval(() => this.render(), this.precision);
+  }
+}
