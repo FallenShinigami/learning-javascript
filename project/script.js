@@ -12,10 +12,52 @@
 
 // console.log("Logged Out ");
 
-let game = "Minecraft";
-function play() {
-  let game = "GTA 6";
-  console.log(game);
+// let game = "Minecraft";
+// function play() {
+//   let game = "GTA 6";
+//   console.log(game);
+// }
+// play();
+// console.log(game);
+
+class Clock {
+  constructor({ template }) {
+    this.template = template;
+    this.timer = null;
+  }
+  render() {
+    let date = new Date();
+    let hr = date.getHours();
+    let min = date.getMinutes();
+    let sec = date.getSeconds();
+
+    if (hr < 10) {
+      hr = "0" + hr;
+    }
+    if (min < 10) {
+      min = "0" + min;
+    }
+    if (sec < 10) {
+      sec = "0" + sec;
+    }
+
+    let output = this.template
+      .replace("h", hr)
+      .replace("m", min)
+      .replace("s", sec);
+    console.log(output);
+  }
+
+  start() {
+    this.render();
+    this.timer = setInterval(() => this.render(), 1000);
+  }
+
+  stop() {
+    clearInterval(this.timer);
+  }
 }
-play();
-console.log(game);
+
+let clock = new Clock({ template: "h:m:s" });
+clock.start();
+clock.stop();
